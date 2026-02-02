@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PennType</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>PennType</h1>
+    
+    <!-- TODO: Task 1 - Add your HTML structure here -->
+    <!-- 
+      You will need:
+      - A container to display the sentence to type (id="sentence-display")
+      - An input field for typing (id="input-field")
+      - A button to restart the test (id="restart-btn")
+      - Areas to display statistics:
+        - WPM display (id="wpm-display")
+        - Accuracy display (id="accuracy-display")
+    -->
+    <div id="sentence-display">sentence</div>
+    <div class="game">
+      <input id="input-field" placeholder="Type here"></input>
+      <div id="restart-btn">Restart</div>
+    </div>
+    <div class="stats">
+      <div id="wpm-display"></div>
+      <div id="accuracy-display"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

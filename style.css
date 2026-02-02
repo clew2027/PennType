@@ -1,0 +1,126 @@
+/* PennType Styles */
+
+/* TODO: Task 2 - Style your application */
+
+/* ============================================
+   SUGGESTED STRUCTURE (feel free to modify):
+   ============================================ */
+
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* TODO: Add font-family, background color, etc. */
+  background-color: #282A2C;
+  font-family: Tahoma, sans-serif;
+}
+
+/* Main container */
+.container {
+  /* TODO: Center your content, add padding, set max-width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  color: #A7A69E;
+}
+
+/* Title */
+h1 {
+  /* TODO: Style the title */
+}
+
+/* Sentence display area */
+#sentence-display {
+  /* TODO: Make the sentence readable and prominent */
+  /* Consider: font-size, line-height, padding, background */
+  color: #75705D;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  line-height: 0cqminx;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding-left: 25%;
+}
+
+/* Input field */
+#input-field {
+  /* TODO: Style the input to be easy to use */
+  /* Consider: width, padding, font-size, border */
+  width: 60%;
+  border: solid 2px #A7A69E;
+  padding: 5px;
+  margin: 15px;
+  cursor:text;
+  background-color: #282A2C;
+  color: #A7A69E;
+
+}
+
+#input-field:focus {
+  border-color: #AE9531;
+  outline:none;
+}
+
+/* Restart button */
+#restart-btn {
+  /* TODO: Style the button */
+  /* Consider: padding, background-color, cursor, hover states */
+  background-color: #A7A69E;
+  color: #282A2C;
+  padding: 5px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  border-radius: 5px;
+  margin-left: 15px;
+  font-size: 15px;
+}
+#restart-btn:hover {
+  background-color:#AE9531;
+  cursor: pointer;
+}
+
+/* Statistics display */
+.stats {
+  /* TODO: Style the statistics area */
+  color: #AE9531;
+  display: flex;
+  gap: 10px;
+  padding-top: 15px;
+}
+
+/* ============================================
+   EXTRA CREDIT: Real-time feedback styles
+   ============================================ */
+
+/* Correct character */
+.correct {
+  /* TODO: Style for correctly typed characters */
+  /* Suggestion: color: green; */
+  color: green;
+}
+
+/* Incorrect character */
+.incorrect {
+  /* TODO: Style for incorrectly typed characters */
+  /* Suggestion: color: red; text-decoration: underline; */
+  color: red;
+  text-decoration: underline;
+}
+
+/* Current character (optional) */
+.current {
+  /* TODO: Highlight the current character to type */
+  /* Suggestion: background-color with some highlight color */
+  background-color: #A7A69E;
+  color:#282A2C;
+}
